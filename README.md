@@ -1,13 +1,13 @@
 # ACKO Claims Tab - V2 Prototype
 
-[![GitHub Pages](https://img.shields.io/badge/demo-live-brightgreen)](https://your-username.github.io/claims-journey-prototype)
+[![GitHub Pages](https://img.shields.io/badge/demo-live-brightgreen)](https://super-supra.github.io/claims-journey)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Contributors](https://img.shields.io/github/contributors/your-username/claims-journey-prototype)](https://github.com/your-username/claims-journey-prototype/graphs/contributors)
+[![Contributors](https://img.shields.io/github/contributors/super-supra/claims-journey)](https://github.com/super-supra/claims-journey/graphs/contributors)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Interactive HTML/CSS/JS prototype matching the high-fidelity mockups for the ACKO Claims tab with dynamic content system and policy-aware claim education.
 
-🎯 **[Live Demo](https://your-username.github.io/claims-journey-prototype)** | 📋 **[Contributing Guide](CONTRIBUTING.md)**
+🎯 **[Live Demo](https://super-supra.github.io/claims-journey)** | 📋 **[Contributing Guide](CONTRIBUTING.md)**
 
 ## Quick Start
 
@@ -135,8 +135,8 @@ The content layer carousel is driven by `content-schema.js`, which maps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/claims-journey-prototype.git
-cd claims-journey-prototype
+git clone https://github.com/super-supra/claims-journey.git
+cd claims-journey
 
 # Open in browser (no build process needed)
 open index.html
