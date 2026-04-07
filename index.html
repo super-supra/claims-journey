@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ACKO Claims Tab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mobile-frame">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Claims</h1>
+            <button class="header-icon" aria-label="Notifications">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </button>
+        </header>
+
+        <!-- Scrollable Content -->
+        <main class="page-content">
+
+            <!-- ============================================
+                 STATE: ACTIVE CLAIMS
+                 ============================================ -->
+            <section id="state-active" class="page-state active">
+
+                <!-- 1. Status Card -->
+                <div class="status-card">
+                    <div class="status-card__top">
+                        <span class="badge badge--review">IN REVIEW</span>
+                        <span class="claim-id">Claim ID<br><strong>#ACK-48291</strong></span>
+                    </div>
+                    <h2 class="status-card__title">Car accident claim</h2>
+                    <p class="status-card__subtitle">Honda City &middot; KA-01-AB-1234</p>
+
+                    <!-- Horizontal Progress Timeline -->
+                    <div class="progress-timeline">
+                        <div class="progress-timeline__track">
+                            <div class="progress-timeline__fill" style="width: 50%"></div>
+                        </div>
+                        <div class="progress-timeline__steps">
+                            <div class="step completed">
+                                <div class="step__dot">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="step__label">Filed</span>
+                                <span class="step__date">Apr 2</span>
+                            </div>
+                            <div class="step completed">
+                                <div class="step__dot">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="step__label">Documents</span>
+                                <span class="step__date">Apr 3</span>
+                            </div>
+                            <div class="step current">
+                                <div class="step__dot"></div>
+                                <span class="step__label">Review</span>
+                                <span class="step__date">In progress</span>
+                            </div>
+                            <div class="step pending">
+                                <div class="step__dot"></div>
+                                <span class="step__label">Survey</span>
+                                <span class="step__date"></span>
+                            </div>
+                            <div class="step pending">
+                                <div class="step__dot"></div>
+                                <span class="step__label">Settlement</span>
+                                <span class="step__date"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="status-card__actions">
+                        <button class="btn btn--filled">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            Chat with us
+                        </button>
+                        <button class="btn btn--outline">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                            Upload docs
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Content Layer (Carousel) -->
+                <div class="content-layer">
+                    <span class="badge badge--stage">REVIEW STAGE</span>
+                    <h3 class="content-layer__title">Understanding your claim</h3>
+
+                    <div class="content-tabs">
+                        <button class="content-tab" data-tab="0">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>What's happening</span>
+                        </button>
+                        <button class="content-tab" data-tab="1">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
+                            <span>What's next</span>
+                        </button>
+                        <button class="content-tab active" data-tab="2">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            <span>Good to know</span>
+                        </button>
+                    </div>
+
+                    <!-- Swipeable Panes -->
+                    <div class="content-panes" id="content-panes">
+                        <!-- Pane 0: What's happening -->
+                        <div class="content-pane" data-pane="0">
+                            <h4>Your claim is being reviewed</h4>
+                            <p>Our claims team has received all your documents and is currently assessing the damage reported in your accident claim. A dedicated claims handler has been assigned to your case.</p>
+                            <p>This typically takes 2-4 business days. You'll be notified as soon as a decision is made or if we need additional information.</p>
+                        </div>
+                        <!-- Pane 1: What's next -->
+                        <div class="content-pane" data-pane="1">
+                            <h4>Preparing for the survey</h4>
+                            <ol class="step-list">
+                                <li>A surveyor will be assigned within 48 hours</li>
+                                <li>They'll contact you to schedule a visit</li>
+                                <li>The survey typically takes 30-45 minutes</li>
+                                <li>Keep your vehicle accessible for inspection</li>
+                            </ol>
+                            <div class="callout">
+                                <p>Don't get your vehicle repaired before the survey &mdash; it may affect your settlement.</p>
+                            </div>
+                        </div>
+                        <!-- Pane 2: Good to know -->
+                        <div class="content-pane active" data-pane="2">
+                            <h4>How your settlement is calculated</h4>
+                            <p>Your settlement amount is based on the surveyor's damage assessment, your policy's coverage limits, and any applicable deductible. ACKO settles based on actual repair costs, not depreciated values.</p>
+                            <div class="callout">
+                                <p>If you disagree with the assessment, you can request a re-evaluation &mdash; we'll walk you through how.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination-dots" id="pagination-dots">
+                        <span class="dot" data-dot="0"></span>
+                        <span class="dot" data-dot="1"></span>
+                        <span class="dot active" data-dot="2"></span>
+                    </div>
+                </div>
+
+                <!-- 3. Ask Chat CTA -->
+                <button class="ask-chat-cta">
+                    <div class="ask-chat-cta__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <div class="ask-chat-cta__text">
+                        <strong>Have questions about your claim?</strong>
+                        <span>Ask Chat &rarr;</span>
+                    </div>
+                </button>
+
+                <!-- 4. File Another Claim -->
+                <button class="row-cta" id="file-another-btn">
+                    <span class="row-cta__icon">+</span>
+                    <div class="row-cta__text">
+                        <strong>File another claim</strong>
+                        <span>For a different policy</span>
+                    </div>
+                    <svg class="row-cta__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+
+                <!-- 4. Past Claims -->
+                <div class="past-claims-card">
+                    <div class="past-claims-card__header">
+                        <h3>Past claims</h3>
+                        <a href="#" class="link">View all</a>
+                    </div>
+                    <div class="past-claim-item">
+                        <div class="past-claim-item__info">
+                            <strong>Windshield damage</strong>
+                            <span>Honda City &middot; Jan 2026</span>
+                        </div>
+                        <div class="past-claim-item__amount">
+                            <strong>&#8377;12,400</strong>
+                            <span class="settled-badge">Settled</span>
+                        </div>
+                    </div>
+                    <div class="past-claim-item">
+                        <div class="past-claim-item__info">
+                            <strong>Health reimbursement</strong>
+                            <span>Family floater &middot; Nov 2025</span>
+                        </div>
+                        <div class="past-claim-item__amount">
+                            <strong>&#8377;34,200</strong>
+                            <span class="settled-badge">Settled</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-spacer"></div>
+            </section>
+
+            <!-- ============================================
+                 STATE: NO ACTIVE CLAIMS
+                 ============================================ -->
+            <section id="state-no-claims" class="page-state">
+
+                <!-- Hero CTA -->
+                <div class="hero-card">
+                    <div class="hero-card__icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+                    </div>
+                    <h2>File a New Claim</h2>
+                    <p>Select your policy and get started in minutes</p>
+                    <button class="btn btn--filled btn--lg" id="file-claim-btn">File a Claim</button>
+                </div>
+
+                <!-- Claim Understanding: Policy-Aware Claim Types (Dynamically Rendered) -->
+                <div class="section-group">
+                    <h3 class="section-heading">Understand your coverage</h3>
+                    <div id="inactive-content-container"></div>
+                </div>
+
+                <!-- Claim History (No-Claims State) -->
+                <div class="past-claims-card">
+                    <div class="past-claims-card__header">
+                        <h3>Past claims</h3>
+                        <a href="#" class="link">View all</a>
+                    </div>
+                    <div class="past-claim-item">
+                        <div class="past-claim-item__info">
+                            <strong>Windshield damage</strong>
+                            <span>Honda City &middot; Jan 2026</span>
+                        </div>
+                        <div class="past-claim-item__amount">
+                            <strong>&#8377;12,400</strong>
+                            <span class="settled-badge">Settled</span>
+                        </div>
+                    </div>
+                    <div class="past-claim-item">
+                        <div class="past-claim-item__info">
+                            <strong>Health reimbursement</strong>
+                            <span>Family floater &middot; Nov 2025</span>
+                        </div>
+                        <div class="past-claim-item__amount">
+                            <strong>&#8377;34,200</strong>
+                            <span class="settled-badge">Settled</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-spacer"></div>
+            </section>
+
+        </main>
+
+        <!-- Bottom Nav -->
+        <nav class="bottom-nav">
+            <button class="nav-item" data-tab="home">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span>Home</span>
+            </button>
+            <button class="nav-item" data-tab="discover">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                <span>Discover</span>
+            </button>
+            <button class="nav-item active" data-tab="claims">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                <span>Claims</span>
+            </button>
+            <button class="nav-item" data-tab="support">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>Support</span>
+            </button>
+        </nav>
+
+    </div>
+
+    <!-- Policy Selection Modal -->
+    <div class="modal-overlay" id="policy-modal">
+        <div class="modal-sheet">
+            <div class="modal-sheet__handle"></div>
+            <h2 class="modal-sheet__title">Select a Policy</h2>
+            <div class="policy-list">
+                <button class="policy-row" data-policy="motor1">
+                    <span class="policy-row__icon">🚗</span>
+                    <div class="policy-row__info">
+                        <strong>Motor Insurance</strong>
+                        <span>Honda City &middot; KA-01-AB-1234</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <button class="policy-row" data-policy="motor2">
+                    <span class="policy-row__icon">🏍️</span>
+                    <div class="policy-row__info">
+                        <strong>Motor Insurance</strong>
+                        <span>Bajaj Pulsar &middot; XYZ5678</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <button class="policy-row" data-policy="health">
+                    <span class="policy-row__icon">🏥</span>
+                    <div class="policy-row__info">
+                        <strong>Health Insurance</strong>
+                        <span>Family Floater &middot; &#8377;5L cover</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <button class="policy-row" data-policy="travel">
+                    <span class="policy-row__icon">✈️</span>
+                    <div class="policy-row__info">
+                        <strong>Travel Insurance</strong>
+                        <span>Annual Multi-Trip</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <button class="policy-row" data-policy="bike">
+                    <span class="policy-row__icon">🛵</span>
+                    <div class="policy-row__info">
+                        <strong>Two-wheeler Insurance</strong>
+                        <span>Hero Scooter &middot; DEF9012</span>
+                    </div>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="content-schema.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
